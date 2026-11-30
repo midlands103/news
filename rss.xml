@@ -14,20 +14,8 @@
 <title>Midlands News</title>
 <link>https://midlands103.github.io/news/</link>
 </image>
-<pubDate>Mon, 30 Nov 2026 09:47:27 +0000</pubDate>
-<lastBuildDate>Mon, 30 Nov 2026 09:47:27 +0000</lastBuildDate>
-<item>
-  <title>10:00 28/11/2026</title>
-  <description></description>
-  <pubDate>Sat, 28 Nov 2026 10:12:46 +0000</pubDate>
-  <enclosure url="https://midlands103.github.io/news/202611280959.mp3" length="12M" type="audio/mpeg" />
-  </item>
-<item>
-  <title>14:00 28/11/2026</title>
-  <description></description>
-  <pubDate>Sat, 28 Nov 2026 14:12:45 +0000</pubDate>
-  <enclosure url="https://midlands103.github.io/news/202611281359.mp3" length="12M" type="audio/mpeg" />
-  </item>
+<pubDate>Mon, 30 Nov 2026 18:34:18 +0000</pubDate>
+<lastBuildDate>Mon, 30 Nov 2026 18:34:18 +0000</lastBuildDate>
 <item>
   <title>19:00 28/11/2026</title>
   <description></description>
@@ -45,6 +33,18 @@
   <description></description>
   <pubDate>Mon, 30 Nov 2026 09:31:52 +0000</pubDate>
   <enclosure url="https://midlands103.github.io/news/202611300859.mp3" length="28M" type="audio/mpeg" />
+  </item>
+<item>
+  <title>13:00 30/11/2026</title>
+  <description></description>
+  <pubDate>Mon, 30 Nov 2026 13:19:13 +0000</pubDate>
+  <enclosure url="https://midlands103.github.io/news/202611301259.mp3" length="17M" type="audio/mpeg" />
+  </item>
+<item>
+  <title>18:00 30/11/2026</title>
+  <description></description>
+  <pubDate>Mon, 30 Nov 2026 18:19:19 +0000</pubDate>
+  <enclosure url="https://midlands103.github.io/news/202611301759.mp3" length="17M" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
